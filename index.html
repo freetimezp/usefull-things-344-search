@@ -12,17 +12,79 @@
     </head>
 
     <body>
-        <div class="search">
-            <div class="icon"></div>
+        <div class="results" id="results"></div>
 
-            <div class="form">
-                <form>
-                    <input type="text" placeholder="Search here" />
-                </form>
+        <div class="search">
+            <div class="toggle">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search something..." />
+            </div>
+
+            <div class="settings">
+                <div class="chips">
+                    <h3>Tabs</h3>
+                    <span class="chip active" data-category="seo">SEO</span>
+                    <span class="chip" data-category="tech">Tech</span>
+                    <span class="chip" data-category="design">Design</span>
+                    <span class="chip" data-category="science">Science</span>
+                </div>
+
+                <div class="section">
+                    <h3>Search Mode</h3>
+
+                    <label><input type="radio" name="mode" checked /> Everything</label>
+                    <label><input type="radio" name="mode" /> Images</label>
+                    <label><input type="radio" name="mode" /> Videos</label>
+                </div>
+
+                <!-- ACCORDION FILTERS -->
+
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <div class="accordion-header">Filters <i class="fa-solid fa-chevron-down"></i></div>
+
+                        <div class="accordion-body">
+                            <label><input type="checkbox" /> Free content</label>
+                            <label><input type="checkbox" /> HD quality</label>
+                            <label><input type="checkbox" /> New content</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h3>Category</h3>
+                    <select id="category">
+                        <option value="">Select category</option>
+                        <option value="technology">Technology</option>
+                        <option value="nature">Nature</option>
+                        <option value="culture">Culture</option>
+                    </select>
+                </div>
+
+                <div class="section">
+                    <h3>Subcategory</h3>
+                    <select id="subcategory">
+                        <option value="">Select subcategory</option>
+                        <option value="javascript">Javascript</option>
+                        <option value="php">PHP</option>
+                        <option value="python">Python</option>
+                    </select>
+                </div>
+
+                <div class="section">
+                    <h3>Filters</h3>
+
+                    <label><input type="checkbox" /> Only free content</label>
+                    <label><input type="checkbox" /> HD quality</label>
+                    <label><input type="checkbox" /> New content</label>
+                </div>
+
+                <button class="search-btn">Search</button>
             </div>
         </div>
-
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 
         <script src="./assets/js/main.js"></script>
     </body>
